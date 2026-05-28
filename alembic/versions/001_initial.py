@@ -70,7 +70,7 @@ def upgrade() -> None:
     roles_table = sa.table(
         "roles",
         sa.column("id", postgresql.UUID(as_uuid=True)),
-        sa.column("name", sa.String),
+        sa.column("name", sa.Enum("ADMIN", "MANAGER", "USER", name="rolename")),
     )
     op.bulk_insert(
         roles_table,
