@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Test database
+test.db
+
+# Virtual environment
+venv/
+
+# Env file
+.env
