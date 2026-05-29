@@ -149,16 +149,16 @@ task-management/
 
 | Action | ADMIN | MANAGER | USER |
 |--------|:-----:|:-------:|:----:|
-| List all users | ✅ | ❌ | ❌ |
-| Create task | ✅ | ✅ | ❌ |
-| View all tasks | ✅ | ❌ | ❌ |
-| View own created/assigned tasks | ✅ | ✅ | ❌ |
-| View own assigned tasks only | ✅ | ✅ | ✅ |
-| Update any task | ✅ | ❌ | ❌ |
-| Update own task (any field) | ✅ | ✅ | ❌ |
-| Update own task status only | ✅ | ✅ | ✅ |
-| Assign task to user | ✅ | ✅ | ❌ |
-| Delete task | ✅ | ❌ | ❌ |
+| List all users | ok | no | no |
+| Create task | ok | ok | no |
+| View all tasks | ok | no | no |
+| View own created/assigned tasks | ok | ok | no |
+| View own assigned tasks only | ok | ok | ok |
+| Update any task | ok | no | no |
+| Update own task (any field) | ok | ok | no |
+| Update own task status only | ok | ok | ok |
+| Assign task to user | ok | ok | no |
+| Delete task | ok | no | no |
 
 ---
 
